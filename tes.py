@@ -1,0 +1,1 @@
+print("Halo nama saya Jonathan Wirawan dan saya suka belajar phython")
